@@ -32,7 +32,7 @@ Individual Jupyter notebooks document the data preparation and analysis of each 
 
 ## Project Status
 
-This is an ongoing project. Notebooks and analytical findings will be added progressively as each stage is completed.
+This is an completed project. 
 
 ## Data Source
 
